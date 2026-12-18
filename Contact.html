@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with independent designer Daniel Brooks about your next project.">
+    <title>Let’s Talk — Daniel Brooks</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body id="top">
+    <header class="site-header sticky top-0 z-20">
+        <nav class="nav-shell flex items-center justify-between" aria-label="Main navigation">
+            <a class="brand" href="./index.html" aria-label="Daniel Brooks home">DB<span>®</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+            <div class="nav-links flex items-center gap-8" id="primary-nav">
+                <a class="nav-link" href="./index.html#home">Home</a><a class="nav-link" href="./index.html#about">About</a><a class="nav-link" href="./Project.html">Projects</a><a class="nav-link" href="./index.html#services">Services</a>
+                <a class="nav-cta active" href="./Contact.html"><span class="pulse-dot"></span> Let's talk <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-page section-wrap">
+            <div class="contact-page-copy reveal">
+                <p class="eyebrow"><span class="status-dot"></span> GOOD IDEAS START HERE</p>
+                <h1>Have a good<br>one <span class="serif-italic">in mind?</span></h1>
+                <p class="section-intro">Share a little about what you’re building, where you’re headed, or the thing you can’t stop thinking about. I’d love to hear it.</p>
+                <div class="contact-details">
+                    <div>
+                        <span class="detail-icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i></span>
+                        <p><small>EMAIL PLACEHOLDER</small><strong>your@email.com</strong></p>
+                    </div>
+                    <div><span class="detail-icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></span><p><small>USUAL RESPONSE TIME</small><strong>Within two business days</strong></p></div>
+                </div>
+                <p class="contact-note"><span class="status-dot"></span> Currently open to select projects</p>
+            </div>
+            <div class="contact-form-card rounded-sm shadow-sm reveal" id="contact-details">
+                <div class="form-card-heading"><div><p class="card-kicker">A GOOD PLACE TO START</p><h2>Tell me a little<br>about <span class="serif-italic">your idea.</span></h2></div><span class="form-spark">✳</span></div>
+                <form class="inquiry-form">
+                    <label for="contact-name">Your name</label>
+                    <input id="contact-name" name="name" type="text" placeholder="How should I address you?">
+                    <label for="contact-email">Email address</label>
+                    <input id="contact-email" name="email" type="email" placeholder="you@example.com">
+                    <label for="contact-project">What are you thinking about?</label>
+                    <textarea id="contact-project" name="project" rows="4" placeholder="A few details about your project, timeline, or big idea..."></textarea>
+                    <button class="button button-dark button-full" type="button">Send a project inquiry <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                    <p class="form-disclaimer">This is a visual contact form and isn’t connected to a submission service.</p>
+                </form>
+            </div>
+        </section>
+        <section class="meeting-strip section-wrap reveal">
+            <div class="meeting-icon"><i class="fa-regular fa-calendar" aria-hidden="true"></i></div><div><p class="card-kicker">PREFER A CONVERSATION?</p><h2>We can start with a <span class="serif-italic">good chat.</span></h2></div><a class="button button-outline" href="#contact-details">Schedule a free call <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-main section-wrap"><a class="brand" href="./index.html">DB<span>®</span></a><p>Independent by choice.<br>Collaborative by nature.</p><div class="footer-links"><a href="./Project.html">Projects</a><a href="./index.html#services">Services</a><a href="./index.html">Back home ↑</a></div></div><div class="footer-bottom section-wrap"><span>© <span data-current-year>2026</span> Daniel Brooks. Made with intention.</span><span>New York, NY · Working everywhere</span></div></footer>
+    <script src="./script.js" defer></script>
+</body>
+
+</html>
